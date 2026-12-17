@@ -5,6 +5,7 @@ import experience from '../data/experience.json';
 import projects from '../data/projects.json';
 import skills from '../data/skills.json';
 import education from '../data/education.json';
+import ProjectCard from '../components/ProjectCard.astro';
 
 const title = `${profile.name} — ${profile.title}`;
 const description = `${profile.tagline}`;
@@ -59,17 +60,28 @@ const description = `${profile.tagline}`;
 
       <section id="projects" aria-labelledby="projects-h">
         <h2 id="projects-h">Projects</h2>
-        <div class="cards">
-          {projects.map((project) => (
-            <article class="card">
-              <h3>{project.name}</h3>
-              <p>{project.blurb}</p>
-              <ul class="tags" aria-label={`Technologies used in ${project.name}`}>
-                {project.tags.map((tag) => <li>{tag}</li>)}
-              </ul>
-            </article>
-          ))}
-        </div>
+
+        {projects.professional.length > 0 && (
+          <div class="project-group" aria-labelledby="professional-h">
+            <h3 id="professional-h" class="project-group-label">Professional work</h3>
+            <div class="cards">
+              {projects.professional.map((project) => (
+                <ProjectCard name={project.name} blurb={project.blurb} tags={project.tags} />
+              ))}
+            </div>
+          </div>
+        )}
+
+        {projects.personal.length > 0 && (
+          <div class="project-group" aria-labelledby="personal-h">
+            <h3 id="personal-h" class="project-group-label">Personal builds</h3>
+            <div class="cards">
+              {projects.personal.map((project) => (
+                <ProjectCard name={project.name} blurb={project.blurb} tags={project.tags} />
+              ))}
+            </div>
+          </div>
+        )}
       </section>
 
       <section id="education" aria-labelledby="education-h">

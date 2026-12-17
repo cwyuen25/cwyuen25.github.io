@@ -1,27 +1,31 @@
-[
-  {
-    "name": "Financial Planner",
-    "blurb": "Self-hosted personal-finance platform: ingests bank-statement PDFs, extracts transactions with LLMs behind a confidence-gated review step, and tracks budgets across household categories. Deployed with Docker.",
-    "tags": ["Next.js", "Prisma", "PostgreSQL", "LLM", "Docker"]
-  },
-  {
-    "name": "Tripolr",
-    "blurb": "AI-assisted travel planning: friend groups pool and vote on places, then an agentic pipeline turns them into optimised day-by-day itineraries — refined with a streaming chat copilot and exported to PDF/iCal.",
-    "tags": ["Next.js", "FastAPI", "AI Agents", "PostgreSQL"]
-  },
-  {
-    "name": "Magpie LLM Gateway",
-    "blurb": "Self-hosted LLM gateway for my homelab AI stack: a single authentication and routing layer in front of model providers, so personal tools share one secure entry point.",
-    "tags": ["Docker", "LLM", "Self-hosted"]
-  },
-  {
-    "name": "Hermes Agent Stack",
-    "blurb": "Personal AI-agent infrastructure: agent runtimes, gateways (including OpenRouter), a mobile push connector and a plugin system — described here at capability level only.",
-    "tags": ["AI Agents", "Gateways", "Self-hosted"]
-  },
-  {
-    "name": "Stock-Advisory Chatbot (case study)",
-    "blurb": "Internship project at AutoML Capital: a React + FastAPI chatbot integrating GPT-3 with real-time market data for conversational financial advice; documented REST APIs and achieved 90% user satisfaction in user testing.",
-    "tags": ["React", "FastAPI", "GPT-3"]
-  }
-]
+{
+  "professional": [
+    {
+      "name": "Stock-Advisory Chatbot (case study)",
+      "blurb": "Internship project at AutoML Capital: a React + FastAPI chatbot integrating GPT-3 with real-time market data for conversational financial advice; documented REST APIs and achieved 90% user satisfaction in user testing.",
+      "tags": ["React", "FastAPI", "GPT-3"]
+    }
+  ],
+  "personal": [
+    {
+      "name": "Financial Planner",
+      "blurb": "Self-hosted personal-finance platform: ingests bank-statement PDFs, extracts transactions with LLMs behind a confidence-gated review step, and tracks budgets across household categories. Deployed with Docker.",
+      "tags": ["Next.js", "Prisma", "PostgreSQL", "LLM", "Docker"]
+    },
+    {
+      "name": "Tripolr",
+      "blurb": "AI-assisted travel planning: friend groups pool and vote on places, then an agentic pipeline turns them into optimised day-by-day itineraries — refined with a streaming chat copilot and exported to PDF/iCal.",
+      "tags": ["Next.js", "FastAPI", "AI Agents", "PostgreSQL"]
+    },
+    {
+      "name": "Magpie LLM Gateway",
+      "blurb": "Self-hosted LLM gateway for my homelab AI stack: a single authentication and routing layer in front of model providers, so personal tools share one secure entry point.",
+      "tags": ["Docker", "LLM", "Self-hosted"]
+    },
+    {
+      "name": "Hermes Agent Stack",
+      "blurb": "Personal AI-agent infrastructure: agent runtimes, gateways (including OpenRouter), a mobile push connector and a plugin system — described here at capability level only.",
+      "tags": ["AI Agents", "Gateways", "Self-hosted"]
+    }
+  ]
+}

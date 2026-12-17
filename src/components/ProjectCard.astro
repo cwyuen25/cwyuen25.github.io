@@ -1,0 +1,16 @@
+---
+interface Props {
+  name: string;
+  blurb: string;
+  tags: string[];
+}
+const { name, blurb, tags } = Astro.props;
+---
+
+<article class="card">
+  <h3>{name}</h3>
+  <p>{blurb}</p>
+  <ul class="tags" aria-label={`Technologies used in ${name}`}>
+    {tags.map((tag) => <li>{tag}</li>)}
+  </ul>
+</article>
