@@ -1,0 +1,41 @@
+[
+  {
+    "name": "Business & Delivery",
+    "items": [
+      "Requirements analysis",
+      "Functional specs & acceptance criteria",
+      "Backlog triage & prioritisation",
+      "UAT strategy & test design",
+      "AI/LLM output evaluation",
+      "Stakeholder coordination",
+      "Defect triage & root-cause analysis",
+      "Agile delivery (Jira)",
+      "KYC / CDD",
+      "HKMA regulatory support"
+    ]
+  },
+  {
+    "name": "Technical",
+    "items": [
+      "Python",
+      "TypeScript / JavaScript",
+      "React",
+      "Next.js",
+      "Java / Spring Boot",
+      "FastAPI",
+      "REST APIs",
+      "PostgreSQL / DB2",
+      "Docker",
+      "Linux (log analysis)",
+      "Git / GitHub",
+      "Confluence"
+    ]
+  },
+  {
+    "name": "Languages",
+    "items": [
+      "English — fluent (professional working language)",
+      "Chinese — native (Cantonese, Mandarin)"
+    ]
+  }
+]

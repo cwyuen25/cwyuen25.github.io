@@ -1,0 +1,38 @@
+[
+  {
+    "role": "Operations Analyst",
+    "org": "Manulife (Allegis, Contract)",
+    "period": "Jul 2026 – Present",
+    "summary": "LLM-assisted underwriting evaluation and customer-service chatbot backlog: turning underwriting rules into structured ground truth for AI evaluation, and prioritising the product backlog with business stakeholders."
+  },
+  {
+    "role": "Technical Business Analyst",
+    "org": "DBS (seconded via IBM, employed by Manpower)",
+    "period": "Nov 2025 – Jun 2026",
+    "summary": "Corporate cash and payments API products: onboarding requirements translated into functional specs and acceptance criteria, customer-facing API UAT, and integration support for corporate clients."
+  },
+  {
+    "role": "Business Analyst",
+    "org": "Manulife (TEK System, Contract)",
+    "period": "Aug 2025 – Nov 2025",
+    "summary": "UAT for an LLM-powered customer-service chatbot: test plans, scenarios and response-accuracy evaluation against business acceptance criteria."
+  },
+  {
+    "role": "Business Analyst",
+    "org": "Bank of China (IT Solutions)",
+    "period": "Jul 2024 – Aug 2025",
+    "summary": "Corporate account opening and digital transformation: bridging business and technology teams through a monolith-to-microservices migration, UAT ownership, and process documentation."
+  },
+  {
+    "role": "Software Developer Intern",
+    "org": "AutoML Capital",
+    "period": "Jun 2023 – Aug 2023",
+    "summary": "Built an LLM stock-advisory chatbot with a React front end and FastAPI back end, integrating GPT-3 for conversational financial advice with real-time market data."
+  },
+  {
+    "role": "EKYC Officer, Operations (Part-time)",
+    "org": "Fusion Bank",
+    "period": "Dec 2021 – Jun 2024",
+    "summary": "Know-your-customer and customer due-diligence checks including fraud detection, plus analytical tools for productivity management and regulatory reporting."
+  }
+]

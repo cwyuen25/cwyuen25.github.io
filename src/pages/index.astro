@@ -1,0 +1,112 @@
+---
+import '../styles/global.css';
+import profile from '../data/profile.json';
+import experience from '../data/experience.json';
+import projects from '../data/projects.json';
+import skills from '../data/skills.json';
+import education from '../data/education.json';
+
+const title = `${profile.name} — ${profile.title}`;
+const description = `${profile.tagline}`;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="profile" />
+    <meta property="og:url" content="https://cwyuen25.github.io/" />
+    <meta name="theme-color" content="#ffffff" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap">
+        <h1>{profile.name}</h1>
+        <p class="full-name">{profile.fullName}</p>
+        <p class="role">{profile.title}</p>
+        <p class="tagline">{profile.tagline}</p>
+        <nav aria-label="Section navigation">
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#education">Education</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="wrap">
+      <section id="experience" aria-labelledby="experience-h">
+        <h2 id="experience-h">Experience</h2>
+        <ol class="timeline">
+          {experience.map((job) => (
+            <li>
+              <p class="job-period">{job.period}</p>
+              <h3>{job.role} · {job.org}</h3>
+              <p>{job.summary}</p>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <section id="projects" aria-labelledby="projects-h">
+        <h2 id="projects-h">Projects</h2>
+        <div class="cards">
+          {projects.map((project) => (
+            <article class="card">
+              <h3>{project.name}</h3>
+              <p>{project.blurb}</p>
+              <ul class="tags" aria-label={`Technologies used in ${project.name}`}>
+                {project.tags.map((tag) => <li>{tag}</li>)}
+              </ul>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section id="education" aria-labelledby="education-h">
+        <h2 id="education-h">Education</h2>
+        <p class="education-line">
+          <strong>{education.degree}</strong> — {education.institution}, {education.years}
+        </p>
+        <p class="education-line">
+          <strong>{education.leadership.role}</strong> — {education.leadership.org}, {education.leadership.years}. {education.leadership.detail}
+        </p>
+      </section>
+
+      <section id="skills" aria-labelledby="skills-h">
+        <h2 id="skills-h">Skills</h2>
+        {skills.map((group) => (
+          <div class="skill-group">
+            <h3>{group.name}</h3>
+            <ul class="chips">
+              {group.items.map((item) => <li>{item}</li>)}
+            </ul>
+          </div>
+        ))}
+      </section>
+
+      <section id="contact" aria-labelledby="contact-h">
+        <h2 id="contact-h">Contact</h2>
+        <ul class="contact-list">
+          <li><a href={`mailto:${profile.email}`}>{profile.email}</a></li>
+          <li><a href={profile.github} rel="me">github.com/cwyuen25</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>© {new Date().getFullYear()} {profile.name} · Last updated {profile.updated} · Built with Astro</p>
+      </div>
+    </footer>
+  </body>
+</html>
